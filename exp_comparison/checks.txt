@@ -1,0 +1,9 @@
+AAA_2013J: mlxtend=8170 mine_pairs=8170 identical=True
+DDD_2013J: mlxtend=26969 mine_pairs=26969 identical=True
+GGG_2014J: mlxtend=2587 mine_pairs=2587 identical=True
+framework vs per_user_tuned: rows 27494 / 27494; max |dNDCG| 1.11e-16; max |dP| 0.00e+00
+popularity_all vs baseline popularity: rows 4538; max |dNDCG| 1.77e-01
+item_knn_all vs baseline item_knn: rows 4538; max |dNDCG| 0.00e+00
+plain_arm_all vs baseline plain_arm_all: rows 4538; max |dNDCG| 5.81e-03
+popularity_success vs baseline popularity_success: rows 4538; max |dNDCG| 5.69e-01
+item_knn_success vs baseline item_knn_success: rows 4538; max |dNDCG| 0.00e+00

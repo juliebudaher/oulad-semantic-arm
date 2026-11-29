@@ -1,0 +1,273 @@
+@prefix edu: <https://w3id.org/oulad-edu#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+edu:CMA a owl:Class ;
+    rdfs:subClassOf edu:Assessment .
+
+edu:DataPlus a owl:Class ;
+    rdfs:label "DataPlus" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "dataplus" .
+
+edu:DualPane a owl:Class ;
+    rdfs:label "DualPane" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "dualpane" .
+
+edu:Exam a owl:Class ;
+    rdfs:subClassOf edu:Assessment .
+
+edu:ExternalQuiz a owl:Class ;
+    rdfs:label "ExternalQuiz" ;
+    rdfs:subClassOf edu:InteractiveActivity ;
+    edu:ouladActivityType "externalquiz" .
+
+edu:Fail a owl:NamedIndividual,
+        edu:FinalResult .
+
+edu:Folder a owl:Class ;
+    rdfs:label "Folder" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "folder" .
+
+edu:Forum a owl:Class ;
+    rdfs:label "Forum" ;
+    rdfs:subClassOf edu:CommunicationActivity ;
+    edu:ouladActivityType "forumng" .
+
+edu:Glossary a owl:Class ;
+    rdfs:label "Glossary" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "glossary" .
+
+edu:Homepage a owl:Class ;
+    rdfs:label "Homepage" ;
+    rdfs:subClassOf edu:NavigationResource ;
+    edu:ouladActivityType "homepage" .
+
+edu:HtmlActivity a owl:Class ;
+    rdfs:label "HtmlActivity" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "htmlactivity" .
+
+edu:OUCollaborate a owl:Class ;
+    rdfs:label "OUCollaborate" ;
+    rdfs:subClassOf edu:CommunicationActivity ;
+    edu:ouladActivityType "oucollaborate" .
+
+edu:OUContent a owl:Class ;
+    rdfs:label "OUContent" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "oucontent" .
+
+edu:OUElluminate a owl:Class ;
+    rdfs:label "OUElluminate" ;
+    rdfs:subClassOf edu:CommunicationActivity ;
+    edu:ouladActivityType "ouelluminate" .
+
+edu:Page a owl:Class ;
+    rdfs:label "Page" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "page" .
+
+edu:Questionnaire a owl:Class ;
+    rdfs:label "Questionnaire" ;
+    rdfs:subClassOf edu:InteractiveActivity ;
+    edu:ouladActivityType "questionnaire" .
+
+edu:Quiz a owl:Class ;
+    rdfs:label "Quiz" ;
+    rdfs:subClassOf edu:InteractiveActivity ;
+    edu:ouladActivityType "quiz" .
+
+edu:Recommendation a owl:Class .
+
+edu:RepeatActivity a owl:Class ;
+    rdfs:label "RepeatActivity" ;
+    rdfs:subClassOf edu:InteractiveActivity ;
+    edu:ouladActivityType "repeatactivity" .
+
+edu:ResourceActivity a owl:Class ;
+    rdfs:label "Resource" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "resource" .
+
+edu:SharedSubpage a owl:Class ;
+    rdfs:label "SharedSubpage" ;
+    rdfs:subClassOf edu:CommunicationActivity ;
+    edu:ouladActivityType "sharedsubpage" .
+
+edu:Subpage a owl:Class ;
+    rdfs:label "Subpage" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "subpage" .
+
+edu:SuccessfulStudent a owl:Class ;
+    rdfs:subClassOf edu:Student ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( edu:Student [ a owl:Class ;
+                        owl:unionOf ( [ a owl:Restriction ;
+                                    owl:hasValue edu:Pass ;
+                                    owl:onProperty edu:hasFinalResult ] [ a owl:Restriction ;
+                                    owl:hasValue edu:Distinction ;
+                                    owl:onProperty edu:hasFinalResult ] ) ] ) ] .
+
+edu:TMA a owl:Class ;
+    rdfs:subClassOf edu:Assessment .
+
+edu:URL a owl:Class ;
+    rdfs:label "URL" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "url" .
+
+edu:UnknownResource a owl:Class ;
+    rdfs:label "UnknownResource" ;
+    rdfs:subClassOf edu:ContentResource ;
+    edu:ouladActivityType "unknown" .
+
+edu:Week a owl:Class .
+
+edu:Wiki a owl:Class ;
+    rdfs:label "Wiki" ;
+    rdfs:subClassOf edu:CommunicationActivity ;
+    edu:ouladActivityType "ouwiki" .
+
+edu:Withdrawn a owl:NamedIndividual,
+        edu:FinalResult .
+
+edu:assessmentOf a owl:ObjectProperty ;
+    rdfs:domain edu:Assessment ;
+    rdfs:range edu:Presentation .
+
+edu:dueDay a owl:DatatypeProperty ;
+    rdfs:domain edu:Assessment ;
+    rdfs:range xsd:integer .
+
+edu:enrolledIn a owl:ObjectProperty ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:Presentation .
+
+edu:firstDay a owl:DatatypeProperty ;
+    rdfs:domain edu:Interaction ;
+    rdfs:range xsd:integer .
+
+edu:hasInteraction a owl:ObjectProperty ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:Interaction .
+
+edu:hasSubmission a owl:ObjectProperty ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:AssessmentSubmission .
+
+edu:lengthDays a owl:DatatypeProperty ;
+    rdfs:domain edu:Presentation ;
+    rdfs:range xsd:integer .
+
+edu:ofModule a owl:ObjectProperty ;
+    rdfs:domain edu:Presentation ;
+    rdfs:range edu:Module .
+
+edu:offeredIn a owl:ObjectProperty ;
+    rdfs:domain edu:LearningResource ;
+    rdfs:range edu:Presentation .
+
+edu:onResource a owl:ObjectProperty ;
+    rdfs:domain edu:Interaction ;
+    rdfs:range edu:LearningResource .
+
+edu:ontology a owl:Ontology ;
+    rdfs:comment "Educational ontology for ontology-enhanced association rule mining on OULAD (MDPI Computers extension of INFUS 2025)." .
+
+edu:ouladActivityType a owl:AnnotationProperty .
+
+edu:ouladId a owl:DatatypeProperty ;
+    rdfs:domain edu:Student ;
+    rdfs:range xsd:string .
+
+edu:recommendedResource a owl:ObjectProperty ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:LearningResource .
+
+edu:ruleAntecedent a owl:AnnotationProperty .
+
+edu:ruleConfidence a owl:AnnotationProperty .
+
+edu:ruleConsequent a owl:AnnotationProperty .
+
+edu:ruleLift a owl:AnnotationProperty .
+
+edu:ruleSupport a owl:AnnotationProperty .
+
+edu:score a owl:DatatypeProperty ;
+    rdfs:domain edu:AssessmentSubmission ;
+    rdfs:range xsd:double .
+
+edu:submittedFor a owl:ObjectProperty ;
+    rdfs:domain edu:AssessmentSubmission ;
+    rdfs:range edu:Assessment .
+
+edu:totalClicks a owl:DatatypeProperty ;
+    rdfs:domain edu:Interaction ;
+    rdfs:range xsd:integer .
+
+edu:usedResource a owl:ObjectProperty ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:LearningResource .
+
+edu:weekFrom a owl:DatatypeProperty ;
+    rdfs:domain edu:LearningResource ;
+    rdfs:range xsd:integer .
+
+edu:weekTo a owl:DatatypeProperty ;
+    rdfs:domain edu:LearningResource ;
+    rdfs:range xsd:integer .
+
+edu:weight a owl:DatatypeProperty ;
+    rdfs:domain edu:Assessment ;
+    rdfs:range xsd:double .
+
+edu:Distinction a owl:NamedIndividual,
+        edu:FinalResult .
+
+edu:Module a owl:Class .
+
+edu:Pass a owl:NamedIndividual,
+        edu:FinalResult .
+
+edu:NavigationResource a owl:Class ;
+    rdfs:subClassOf edu:LearningResource .
+
+edu:hasFinalResult a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain edu:Student ;
+    rdfs:range edu:FinalResult .
+
+edu:AssessmentSubmission a owl:Class .
+
+edu:Interaction a owl:Class .
+
+edu:FinalResult a owl:Class .
+
+edu:InteractiveActivity a owl:Class ;
+    rdfs:subClassOf edu:LearningResource .
+
+edu:Presentation a owl:Class .
+
+edu:CommunicationActivity a owl:Class ;
+    rdfs:subClassOf edu:LearningResource .
+
+edu:Assessment a owl:Class .
+
+edu:Student a owl:Class .
+
+edu:LearningResource a owl:Class .
+
+edu:ContentResource a owl:Class ;
+    rdfs:subClassOf edu:LearningResource .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( edu:CommunicationActivity edu:ContentResource edu:InteractiveActivity edu:NavigationResource ) .
+

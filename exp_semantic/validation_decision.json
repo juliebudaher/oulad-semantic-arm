@@ -1,0 +1,16 @@
+{
+  "week_pref": false,
+  "validation_means": [
+    {
+      "week_pref": false,
+      "NDCG": 0.3329740516225461,
+      "P": 0.31318174580761854
+    },
+    {
+      "week_pref": true,
+      "NDCG": 0.3329740516225461,
+      "P": 0.31318174580761854
+    }
+  ],
+  "rule": "pick week_pref with higher mean validation NDCG@10 (cutoff 60); ties -> False"
+}

@@ -1,0 +1,29 @@
+# SHACL Advanced Features: rules of Appendix A of the article.
+
+@prefix edu: <https://w3id.org/oulad-edu#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+edu:RecommendationShape a sh:NodeShape ;
+  sh:targetClass edu:Student ;
+  sh:rule [ a sh:SPARQLRule ; sh:order 0 ;
+    edu:ruleConfidence "0.82"^^xsd:decimal ;
+    edu:ruleLift "1.31"^^xsd:decimal ;
+    sh:construct """PREFIX edu: <https://w3id.org/oulad-edu#>
+CONSTRUCT { $this edu:recommendedResource edu:site_C }
+WHERE { $this edu:usedResource edu:site_A .
+        FILTER NOT EXISTS { $this edu:usedResource edu:site_C } }""" ] ;
+  sh:rule [ a sh:SPARQLRule ; sh:order 1 ;
+    sh:construct """PREFIX edu: <https://w3id.org/oulad-edu#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+CONSTRUCT { $this edu:recommendedResource ?r }
+WHERE { $this edu:usedResource ?x .
+        ?x a/rdfs:subClassOf* edu:OUContent .
+        ?r edu:inCatalog true ; a/rdfs:subClassOf* edu:URL .
+        FILTER NOT EXISTS { $this edu:usedResource ?r } }""" ] .
+
+# A recommended learning resource must never be an already used one
+edu:ClosedWorldShape a sh:NodeShape ;
+  sh:targetClass edu:Student ;
+  sh:property [ sh:path edu:recommendedResource ;
+                sh:disjoint edu:usedResource ] .

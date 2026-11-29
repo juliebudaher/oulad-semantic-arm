@@ -1,0 +1,26 @@
+digraph F {
+  graph [fontname="Helvetica", splines=true, pad=0.12, outputorder=edgesfirst];
+  node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#4A4A4A", penwidth=1.1, width=1.95, height=0.72, fixedsize=true];
+  edge  [color="#4A4A4A", arrowsize=0.7, penwidth=1.1];
+
+  oulad [pos="0,2.5!",  label="OULAD\nstudents, VLE interactions,\nassessments, results", shape=cylinder, height=0.9, style=filled, fillcolor="#F2F2F2"];
+  prep  [pos="2.4,2.5!", label="1. Preprocessing\nfirst use per resource,\ntime-based split"];
+  mine  [pos="4.8,2.5!", label="2. Outcome-aware mining\ntwo-item rules from\nsuccessful students"];
+  gen   [pos="7.2,2.5!", label="3. Generalized rules\nresources extended with\ntype and super-class"];
+
+  kg    [pos="1.2,1.5!", label="Knowledge graph\nstudents, resources,\ninteractions, results", fillcolor="#E8F0FA", color="#2F6DB5"];
+  onto  [pos="4.8,1.5!", label="Educational ontology\nactivity-type hierarchy\n(4 super-classes)", fillcolor="#E8F0FA", color="#2F6DB5"];
+
+  prune [pos="7.2,0.5!", label="4. Ontology-guided\npruning and ranking\n(confidence, lift)", fillcolor="#E8F0FA", color="#2F6DB5"];
+  trans [pos="4.8,0.5!", label="5. Rule translation\nwith closed-world handling\nOWL | SWRL | SHACL | SPARQL", fillcolor="#E8F0FA", color="#2F6DB5", width=2.2];
+  reason[pos="2.4,0.5!", label="6. Reasoning over\nthe knowledge graph", fillcolor="#E8F0FA", color="#2F6DB5"];
+  out   [pos="0,0.5!",  label="Ranked recommendations\nwith explanations\n(rule + hierarchy path)", fillcolor="#2F6DB5", fontcolor="#FFFFFF", color="#2F6DB5"];
+
+  oulad -> prep -> mine -> gen;
+  gen -> prune -> trans -> reason -> out;
+  oulad -> kg   [style=dashed, color="#2F6DB5"];
+  onto  -> kg   [style=dashed, color="#2F6DB5"];
+  onto  -> gen  [style=dashed, color="#2F6DB5"];
+  onto  -> prune[style=dashed, color="#2F6DB5"];
+  kg    -> reason [style=dashed, color="#2F6DB5"];
+}
