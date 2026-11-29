@@ -1,0 +1,9 @@
+engine,n_triples,equal_expected,missing,extra
+python_reference,11,True,,
+sparql_oxigraph,11,True,[],[]
+sparql_rdflib,11,True,[],[]
+shacl_pyshacl,11,True,[],[]
+owl_hermit,11,True,[],[]
+owl_pellet,11,True,[],[]
+swrl_pellet,11,True,[],[]
+owl_pellet_legacy,4,False,"[('s_none_url', 3, 'u1'), ('s_none_url', 3, 'u2'), ('s_none_url', 3, 'u3'), ('s_some_url', 3, 'u2'), ('s_some_url', 3, 'u3'), ('s_some_url', 4, 'u2'), ('s_some_url', 4, 'u3')]",[]

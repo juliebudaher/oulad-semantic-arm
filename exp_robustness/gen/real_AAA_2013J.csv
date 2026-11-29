@@ -1,0 +1,7 @@
+presentation,engine,n_rules,n_students,rules_by_kind,n_triples_ref,n_triples,identical,seconds
+AAA_2013J,sparql_oxigraph,65,30,"{""RR"": 30, ""CR"": 20, ""RC"": 10, ""CC"": 5}",144,144,True,0.047159433364868164
+AAA_2013J,sparql_rdflib,65,30,"{""RR"": 30, ""CR"": 20, ""RC"": 10, ""CC"": 5}",144,144,True,75.17295813560486
+AAA_2013J,shacl_pyshacl,65,30,"{""RR"": 30, ""CR"": 20, ""RC"": 10, ""CC"": 5}",144,144,True,31.45764446258545
+AAA_2013J,owl_hermit,65,30,"{""RR"": 30, ""CR"": 20, ""RC"": 10, ""CC"": 5}",144,144,True,30.71207094192505
+AAA_2013J,owl_pellet,65,30,"{""RR"": 30, ""CR"": 20, ""RC"": 10, ""CC"": 5}",144,144,True,12.371954441070557
+AAA_2013J,swrl_pellet,65,30,"{""RR"": 30, ""CR"": 20, ""RC"": 10, ""CC"": 5}",144,144,True,370.54915499687195

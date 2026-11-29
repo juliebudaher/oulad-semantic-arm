@@ -1,0 +1,4 @@
+AAA_2013J all max_len=2: fpgrowth rules=2398 (9.2s) apriori rules=2398 (0.1s) identical=True
+AAA_2013J success max_len=3: fpgrowth rules=153130 (117.0s) apriori rules=153130 (14.2s) identical=True
+GGG_2014J all max_len=3: fpgrowth rules=64170 (25.5s) apriori rules=64170 (2.7s) identical=True
+EEE_2014B all max_len=2: fpgrowth rules=1872 (3.4s) apriori rules=1872 (0.1s) identical=True

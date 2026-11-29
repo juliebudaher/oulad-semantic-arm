@@ -1,0 +1,55 @@
+AAA_2013J: rules_all=2398 (0.5s) rules_success=1359 (0.2s)
+AAA_2013J: max_len3 all rules=232465 (17.3s)
+AAA_2013J: max_len3 success rules=153130 (25.6s)
+AAA_2013J: done in 93.1s
+AAA_2014J: rules_all=2486 (0.4s) rules_success=1769 (0.2s)
+AAA_2014J: max_len3 all rules=209244 (13.6s)
+AAA_2014J: max_len3 success rules=167176 (19.1s)
+AAA_2014J: done in 79.1s
+BBB_2013B: rules_all=1722 (0.1s) rules_success=1110 (0.1s)
+BBB_2013B: done in 11.1s
+BBB_2013J: rules_all=1830 (0.1s) rules_success=957 (0.1s)
+BBB_2013J: done in 15.0s
+BBB_2014B: rules_all=2029 (0.1s) rules_success=1322 (0.2s)
+BBB_2014B: done in 11.7s
+BBB_2014J: rules_all=4831 (0.2s) rules_success=2107 (0.2s)
+BBB_2014J: done in 25.7s
+CCC_2014B: rules_all=3784 (0.2s) rules_success=1739 (0.2s)
+CCC_2014B: done in 15.0s
+CCC_2014J: rules_all=3699 (0.4s) rules_success=2070 (0.4s)
+CCC_2014J: done in 33.4s
+DDD_2013B: rules_all=17359 (0.6s) rules_success=5764 (1.0s)
+DDD_2013B: done in 22.1s
+DDD_2013J: rules_all=12052 (0.5s) rules_success=6520 (0.8s)
+DDD_2013J: done in 58.4s
+DDD_2014B: rules_all=10406 (0.4s) rules_success=7645 (0.8s)
+DDD_2014B: done in 16.9s
+DDD_2014J: rules_all=8374 (0.4s) rules_success=3980 (0.5s)
+DDD_2014J: done in 25.9s
+EEE_2013J: rules_all=1427 (0.1s) rules_success=198 (0.1s)
+EEE_2013J: done in 8.5s
+EEE_2014B: rules_all=1872 (0.1s) rules_success=171 (0.1s)
+EEE_2014B: done in 6.8s
+EEE_2014J: rules_all=2176 (0.1s) rules_success=171 (0.1s)
+EEE_2014J: done in 9.7s
+FFF_2013B: rules_all=20115 (1.7s) rules_success=9983 (1.7s)
+FFF_2013B: done in 50.3s
+FFF_2013J: rules_all=22009 (1.6s) rules_success=9929 (2.1s)
+FFF_2013J: done in 65.6s
+FFF_2014B: rules_all=15862 (0.8s) rules_success=7860 (1.5s)
+FFF_2014B: done in 42.6s
+FFF_2014J: rules_all=21412 (1.4s) rules_success=6533 (1.7s)
+FFF_2014J: done in 114.8s
+GGG_2013J: rules_all=862 (0.1s) rules_success=223 (0.1s)
+GGG_2013J: max_len3 all rules=50229 (2.7s)
+GGG_2013J: max_len3 success rules=18399 (3.5s)
+GGG_2013J: done in 29.6s
+GGG_2014B: rules_all=1033 (0.1s) rules_success=230 (0.1s)
+GGG_2014B: max_len3 all rules=54565 (2.6s)
+GGG_2014B: max_len3 success rules=20052 (3.7s)
+GGG_2014B: done in 28.3s
+GGG_2014J: rules_all=1172 (0.1s) rules_success=243 (0.1s)
+GGG_2014J: max_len3 all rules=64170 (3.2s)
+GGG_2014J: max_len3 success rules=20871 (2.0s)
+GGG_2014J: done in 19.1s
+TOTAL wall time 398.2s with 2 workers
