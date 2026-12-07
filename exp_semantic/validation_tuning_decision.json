@@ -1,0 +1,41 @@
+{
+  "chosen": "succ_nolift",
+  "means": [
+    {
+      "candidate": "succ_nolift",
+      "NDCG": 0.7513829477961402,
+      "coverage": 1.0,
+      "n_rules": 13086.954545454546
+    },
+    {
+      "candidate": "succ_lift1.0",
+      "NDCG": 0.7513804031652724,
+      "coverage": 1.0,
+      "n_rules": 13086.954545454546
+    },
+    {
+      "candidate": "union_lift1.0",
+      "NDCG": 0.7513804031652724,
+      "coverage": 1.0,
+      "n_rules": 13346.818181818182
+    },
+    {
+      "candidate": "union_lift1.2",
+      "NDCG": 0.6637092371171112,
+      "coverage": 0.98556922390561,
+      "n_rules": 8679.136363636364
+    },
+    {
+      "candidate": "succ_lift1.1",
+      "NDCG": 0.4786456153703478,
+      "coverage": 0.9820043148349278,
+      "n_rules": 5702.136363636364
+    },
+    {
+      "candidate": "succ_lift1.2",
+      "NDCG": 0.3329740516225461,
+      "coverage": 0.9200280979773051,
+      "n_rules": 3354.7272727272725
+    }
+  ]
+}

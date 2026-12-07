@@ -1,0 +1,7 @@
+method,mean_diff,fw_better,fw_worse,p
+popularity_all,0.0996,7,0,0.015625
+item_knn_all,0.0389,7,0,0.015625
+plain_arm_all,0.09,6,1,0.03125
+popularity_success,-0.0254,0,7,0.015625
+item_knn_success,-0.0236,0,7,0.015625
+fair_arm_success_nolift,0.0,4,2,0.84375

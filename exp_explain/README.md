@@ -1,0 +1,24 @@
+# Properties of the explanations (Sections 7.4 and 8.4)
+
+Offline analysis, without users, of the explanations of the framework and of plain ARM under the same conditions at cutoff 60
+with K = 10, with the complete training data (selected setting) and with the cutoff-limited training data.
+
+## Commands (from the root of the repository)
+
+```
+python exp_explain/explain_metrics.py   # exp_explain/summary.csv, exp_explain/per_presentation.csv, results/explanations_all.csv.gz
+python exp_explain/export_rules.py      # rules/mined_rules_selected_setting_cutoff60.csv.gz
+```
+
+## Measures
+
+- Fidelity: share of the explanations whose rule fires for the student and produces the recommended learning resource (or a
+  class containing it) under the closed-world condition.
+- Share of the test students who receive ten explained recommendations (among those with at least one recommendation).
+- Share of the explanations that contain an ontology path or rely on a generalized rule.
+- Confidence and lift of the cited rules (median, share with a lift of at least 1.1).
+
+## Outputs
+
+`summary.csv` (Table 7), `per_presentation.csv`, and the explanations of every recommendation in
+`results/explanations_all.csv.gz`.

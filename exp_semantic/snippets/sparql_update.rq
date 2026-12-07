@@ -1,0 +1,15 @@
+# SPARQL Update: class-to-class rules of Appendix A of the article.
+# The full implementation for all rule kinds is in exp_robustness/gen_reasoning.py.
+
+PREFIX edu: <https://w3id.org/oulad-edu#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+INSERT { ?rec edu:student ?s ; edu:rule ?rule ; edu:resource ?r }
+WHERE {
+  VALUES (?rule ?a ?c) { (edu:rule_1 edu:OUContent edu:URL) }
+  ?s a edu:Student ; edu:usedResource ?x .
+  ?x a/rdfs:subClassOf* ?a .
+  ?r edu:inCatalog true ; a/rdfs:subClassOf* ?c .
+  FILTER NOT EXISTS { ?s edu:usedResource ?r }
+  BIND(IRI(CONCAT(STR(?rule), "__", STRAFTER(STR(?s), "#"), "__",
+                  STRAFTER(STR(?r), "#"))) AS ?rec)
+}

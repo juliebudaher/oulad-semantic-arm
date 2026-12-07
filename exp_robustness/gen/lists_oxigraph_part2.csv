@@ -1,0 +1,7 @@
+setting,presentation,n_rules,n_RR,n_CR,n_RC,n_CC,n_students,n_stage2_students,triples_identical,n_triples,lists_identical,oxigraph_seconds
+cutoff_limited,EEE_2013J,1738,901,234,476,127,152,142,True,231432,1.0,18.95
+cutoff_limited,EEE_2014B,1712,924,185,497,106,106,97,True,180840,1.0,14.19
+cutoff_limited,EEE_2014J,1687,834,224,495,134,174,166,True,458714,1.0,30.07
+cutoff_limited,GGG_2013J,543,278,43,181,41,153,152,True,127080,1.0,6.62
+cutoff_limited,GGG_2014B,534,263,41,189,41,136,133,True,164518,1.0,8.69
+cutoff_limited,GGG_2014J,879,461,84,273,61,116,113,True,199630,1.0,11.63

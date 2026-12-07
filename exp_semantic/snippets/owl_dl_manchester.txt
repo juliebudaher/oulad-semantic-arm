@@ -1,0 +1,29 @@
+# OWL DL (Manchester syntax): rules of Appendix A of the article.
+# A class consequent is expanded into one class per member of the class.
+
+# Conference version (activity types, open world)
+Class: RecommendURL
+    EquivalentTo: Student and (hasActivityType value oucontent)
+        and (hasActivityType value resource)
+
+# Resource-level rule with closed-world handling
+Class: Rec_0_site_C
+    SubClassOf: Recommendation
+    Annotations: edu:ruleConfidence 0.82, edu:ruleLift 1.31
+    EquivalentTo: Student and (usedResource value site_A)
+        and not (usedResource value site_C)
+
+# Generalized rule OUContent => URL, one class per URL of the catalog
+Class: Rec_1_site_U1
+    Annotations: edu:ruleConfidence 0.78, edu:ruleLift 1.12
+    EquivalentTo: Student and (usedResource some OUContent)
+        and not (usedResource value site_U1)
+Class: Rec_1_site_U2
+    EquivalentTo: Student and (usedResource some OUContent)
+        and not (usedResource value site_U2)
+
+# Closure axiom of a student and unique names of the learning resources
+Individual: student_123
+    Types: Student, usedResource only {site_A, site_U1}
+    Facts: usedResource site_A, usedResource site_U1
+DifferentIndividuals: site_A, site_C, site_U1, site_U2

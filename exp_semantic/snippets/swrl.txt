@@ -1,0 +1,9 @@
+# SWRL: rules of Appendix A of the article. NotUsed_r is the OWL class not (usedResource value r).
+
+Student(?s) ^ usedResource(?s, site_A) ^ NotUsed_site_C(?s)
+    -> Rec_0_site_C(?s)
+
+Student(?s) ^ usedResource(?s, ?x) ^ OUContent(?x) ^ NotUsed_site_U1(?s)
+    -> Rec_1_site_U1(?s)
+Student(?s) ^ usedResource(?s, ?x) ^ OUContent(?x) ^ NotUsed_site_U2(?s)
+    -> Rec_1_site_U2(?s)
