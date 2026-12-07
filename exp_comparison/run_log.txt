@@ -1,0 +1,27 @@
+AAA_2013J done 5.3 s
+AAA_2014J done 4.4 s
+BBB_2013B done 11.3 s
+BBB_2013J done 14.0 s
+BBB_2014B done 9.9 s
+BBB_2014J done 21.9 s
+CCC_2014B done 13.8 s
+CCC_2014J done 19.1 s
+DDD_2013B done 25.7 s
+DDD_2013J done 29.4 s
+DDD_2014B done 16.7 s
+DDD_2014J done 20.1 s
+EEE_2013J done 8.1 s
+EEE_2014B done 5.5 s
+EEE_2014J done 9.6 s
+FFF_2013B done 18.2 s
+FFF_2013J done 23.0 s
+FFF_2014B done 17.5 s
+FFF_2014J done 41.6 s
+GGG_2013J done 5.6 s
+GGG_2014B done 5.3 s
+GGG_2014J done 5.0 s
+TOTAL 333.9 s
+
+real	5m36.647s
+user	3m7.752s
+sys	0m2.344s

@@ -1,0 +1,7 @@
+approach,runs,timeouts,cells_skipped,timeout_rate_runs
+owl_hermit,12,0,0,0.0
+owl_pellet,15,0,0,0.0
+shacl_pyshacl,15,0,0,0.0
+sparql_oxigraph,50,0,0,0.0
+sparql_rdflib,30,0,0,0.0
+swrl_pellet,7,2,1,0.2857142857142857

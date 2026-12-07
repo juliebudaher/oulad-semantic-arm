@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "Code, ontology and results for Compiling Mined Association Rules into Executable Ontology Knowledge for Explainable Recommendation of Learning Resources"
+version: "1.1"
+license: MIT
+authors:
+  - family-names: "Bu Daher"
+    given-names: "Julie"
+    orcid: "https://orcid.org/0000-0003-0438-5027"
+    affiliation: "Beirut Arab University"
+  - family-names: "Skafi"
+    given-names: "Mahmoud"
+    orcid: "https://orcid.org/0000-0003-4881-8103"
+    affiliation: "Beirut Arab University"
+keywords: [association rule mining, ontology, knowledge graph, OWL, SHACL, SPARQL, explainable recommendation, learning analytics, OULAD]
+references:
+  - type: conference-paper
+    title: "Semantic Association Rule Mining for Recommendations in E-Learning"
+    authors:
+      - family-names: "Bu Daher"
+        given-names: "Julie"
+      - family-names: "Skafi"
+        given-names: "Mahmoud"
+    year: 2025
+    doi: "10.1007/978-3-031-98565-2_20"
