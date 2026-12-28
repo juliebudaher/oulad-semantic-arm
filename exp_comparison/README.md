@@ -14,7 +14,7 @@ The large per-student output `per_user_comparison.csv.gz` is stored in `results/
 
 - Split: `build_split(level='site', cutoff, test_frac=0.2, outcome_filter, min_item_students=5, seed=42)`, cutoffs 30/60/90,
   K 5/10. The test students and ground truths are identical for every training population.
-- Framework (selected setting): `semrec.SemanticModel` trained on the successful students with support 0.05, confidence 0.7
+- Approach (selected setting): `semrec.SemanticModel` trained on the successful students with support 0.05, confidence 0.7
   and no lift threshold. Its per-student results are identical to `exp_semantic/summary_tuned.csv` (`checks.txt`).
 - Plain ARM under the same conditions: the same rules without the semantic layer (no generalized rules, no pruning, no tiers),
   ranked by confidence and then lift, with the learning resources already used excluded. The rules are identical to those of
@@ -26,7 +26,7 @@ The large per-student output `per_user_comparison.csv.gz` is stored in `results/
 
 | File | Content |
 |---|---|
-| `task1_framework_vs_fair_arm.csv`, `task1_per_presentation_c60_k10.csv` | Framework vs plain ARM under the same conditions, all cutoffs and K |
+| `task1_framework_vs_fair_arm.csv`, `task1_per_presentation_c60_k10.csv` | Approach vs plain ARM under the same conditions, all cutoffs and K |
 | `task2_ablation_c60_k10.csv`, `task2_generalised_share_c60.csv`, `task2_subgroups_c60_k10.csv`, `task2_catalog_diversity_c60_k10.csv`, `rule_counts.csv`, `task2_rule_counts_summary.csv` | Ablation, share of the generalized rules, cold-start students, catalog coverage and diversity, rule counts |
 | `task3_presentation_level_c60_k10.csv`, `task3_mixedlm_c60_k10.csv` | Bootstrap confidence intervals over the presentations (10,000 resamples, seed 42), Wilcoxon tests over the 22 presentation means with the Holm correction, mixed model |
 | `task4_availability_c60_k10.csv`, `availability_per_presentation.csv` | Share of the recommended resources used by a training student before the cutoff, and planned after the cutoff week |

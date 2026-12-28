@@ -14,6 +14,6 @@ for (m, p), g in svle.groupby(["code_module", "code_presentation"]):
     g.to_csv(f"{d}/studentVle.csv", index=False)
     for f in ("studentInfo.csv", "vle.csv"):
         if not os.path.exists(f"{d}/{f}"):
-            os.symlink(f"{SRC}/{f}", f"{d}/{f}")
+            os.symlink(os.path.abspath(f"{SRC}/{f}"), f"{d}/{f}")
     print(m, p, len(g), flush=True)
 print("total rows", len(svle), "seconds", round(time.time() - t, 1))

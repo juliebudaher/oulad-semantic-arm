@@ -1,7 +1,7 @@
 # Temporal validity: chronological and cutoff-limited evaluations (Sections 7.2, 8.2 and S4)
 
 Shared settings: site level, learning resources used by at least five students, K = 10, support 0.05, confidence 0.7, rules of
-two items. The framework uses the selected setting (rules of successful students, no lift threshold). As a check, the "paper"
+two items. The approach uses the selected setting (rules of successful students, no lift threshold). As a check, the "paper"
 variant of `step3_prospective.py` reproduces `exp_semantic/summary_tuned.csv` exactly (cutoff 60: NDCG@10 0.7606).
 
 ## Commands (from the root of the repository)
@@ -14,7 +14,7 @@ python exp_chrono/step2_chrono.py       # chronological evaluation with the retr
 python exp_chrono/step2_reference.py    # matched within-presentation reference
 python exp_chrono/chrono_safe.py        # cutoff-safe alignment, chronological evaluation and reference
 python exp_chrono/step3_prospective.py  # cutoff-limited training within each presentation
-python exp_chrono/step3_ablation.py     # ablation of the framework with cutoff-limited training
+python exp_chrono/step3_ablation.py     # ablation of the approach with cutoff-limited training
 ```
 
 ## Alignment of the learning resources
@@ -53,7 +53,7 @@ and has a cost of at most 2.
 Same split as the article for the 22 presentations at cutoffs 30, 60 and 90. Variants of the training data: `paper` (complete
 histories), `trunc_all` (learning resources first used by the training students up to the cutoff day, no outcome filter), and
 `trunc_succ` and `full_all` for decomposition. The test inputs and ground truths are the same in every variant. The fallback
-baselines of Table 5 are in `exp_robustness/`.
+baselines of Table 4 are in `exp_robustness/`.
 
 ## Notes
 

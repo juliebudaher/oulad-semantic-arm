@@ -1,9 +1,10 @@
 """Cache per-presentation first-use tables and per-resource features."""
-import sys, pandas as pd, numpy as np
+import os, sys, pandas as pd, numpy as np
 sys.path.insert(0, "./exp_baselines")
 import oulad_pipeline as op
 from run_baselines import PRESENTATIONS, CACHE
 OUT = "./exp_chrono/cache"
+os.makedirs(OUT, exist_ok=True)
 feats = []
 for p in PRESENTATIONS:
     df = op.load_oulad(f"{CACHE}/{p}", [p])
