@@ -1,0 +1,57 @@
+kind,n_rules,n_students,owl_classes,mean_class_size,n_triples_ref,engine,seconds,peak_mb,status,identical
+RR,10,50,10,1.0,0,python_reference,0.0034,,ok,True
+RR,10,50,10,1.0,0,sparql_oxigraph,0.0061,89.0,ok,True
+RR,10,50,10,1.0,0,sparql_rdflib,0.1678,124.0,ok,True
+RR,10,50,10,1.0,0,shacl_pyshacl,5.6764,136.0,ok,True
+RR,10,50,10,1.0,0,owl_hermit,7.9561,260.0,ok,True
+RR,10,50,10,1.0,0,owl_pellet,4.3259,252.0,ok,True
+RR,10,50,10,1.0,0,swrl_pellet,7.1183,314.0,ok,True
+RR,50,50,50,1.0,14,python_reference,0.0056,,ok,True
+RR,50,50,50,1.0,14,sparql_oxigraph,0.0078,126.0,ok,True
+RR,50,50,50,1.0,14,sparql_rdflib,0.3548,126.0,ok,True
+RR,50,50,50,1.0,14,shacl_pyshacl,24.1769,136.0,ok,True
+RR,50,50,50,1.0,14,owl_hermit,9.523,289.0,ok,True
+RR,50,50,50,1.0,14,owl_pellet,3.6325,259.0,ok,True
+RR,50,50,50,1.0,14,swrl_pellet,43.6341,322.0,ok,True
+CR,10,50,10,1.0,8,python_reference,0.0036,,ok,True
+CR,10,50,10,1.0,8,sparql_oxigraph,0.0132,95.0,ok,True
+CR,10,50,10,1.0,8,sparql_rdflib,0.6217,127.0,ok,True
+CR,10,50,10,1.0,8,shacl_pyshacl,5.9759,136.0,ok,True
+CR,10,50,10,1.0,8,owl_hermit,5.6447,256.0,ok,True
+CR,10,50,10,1.0,8,owl_pellet,3.7023,253.0,ok,True
+CR,10,50,10,1.0,8,swrl_pellet,12.0943,513.0,ok,True
+CR,50,50,50,1.0,54,python_reference,0.0058,,ok,True
+CR,50,50,50,1.0,54,sparql_oxigraph,0.0309,95.0,ok,True
+CR,50,50,50,1.0,54,sparql_rdflib,2.2193,127.0,ok,True
+CR,50,50,50,1.0,54,shacl_pyshacl,29.0142,136.0,ok,True
+CR,50,50,50,1.0,54,owl_hermit,15.3976,287.0,ok,True
+CR,50,50,50,1.0,54,owl_pellet,7.7098,274.0,ok,True
+CR,50,50,50,1.0,54,swrl_pellet,205.0606,1510.0,ok,True
+RC,10,50,568,56.8,11423,python_reference,0.0113,,ok,True
+RC,10,50,568,56.8,11423,sparql_oxigraph,0.1455,150.0,ok,True
+RC,10,50,568,56.8,11423,sparql_rdflib,28.7052,627.0,ok,True
+RC,10,50,568,56.8,11423,shacl_pyshacl,7.6418,179.0,ok,True
+RC,10,50,568,56.8,11423,owl_hermit,,331.0,timeout,
+RC,10,50,568,56.8,11423,owl_pellet,,328.0,timeout,
+RC,10,50,568,56.8,11423,swrl_pellet,,494.0,timeout,
+RC,50,50,2499,50.0,38364,python_reference,0.0545,,ok,True
+RC,50,50,2499,50.0,38364,sparql_oxigraph,0.5231,202.0,ok,True
+RC,50,50,2499,50.0,38364,sparql_rdflib,100.7986,643.0,ok,True
+RC,50,50,2499,50.0,38364,shacl_pyshacl,33.9417,249.0,ok,True
+RC,50,50,2499,50.0,38364,owl_hermit,,,not run,
+RC,50,50,2499,50.0,38364,owl_pellet,,,not run,
+RC,50,50,2499,50.0,38364,swrl_pellet,,,not run,
+CC,10,50,506,50.6,20035,python_reference,0.0104,,ok,True
+CC,10,50,506,50.6,20035,sparql_oxigraph,0.503,220.0,ok,True
+CC,10,50,506,50.6,20035,sparql_rdflib,91.1384,1161.0,ok,True
+CC,10,50,506,50.6,20035,shacl_pyshacl,24.1202,197.0,ok,True
+CC,10,50,506,50.6,20035,owl_hermit,,342.0,timeout,
+CC,10,50,506,50.6,20035,owl_pellet,,320.0,timeout,
+CC,10,50,506,50.6,20035,swrl_pellet,,4338.0,timeout,
+CC,50,50,1903,38.1,57535,python_reference,0.0468,,ok,True
+CC,50,50,1903,38.1,57535,sparql_oxigraph,1.7342,385.0,ok,True
+CC,50,50,1903,38.1,57535,sparql_rdflib,255.6391,1245.0,ok,True
+CC,50,50,1903,38.1,57535,shacl_pyshacl,83.5603,304.0,ok,True
+CC,50,50,1903,38.1,57535,owl_hermit,,,not run,
+CC,50,50,1903,38.1,57535,owl_pellet,,,not run,
+CC,50,50,1903,38.1,57535,swrl_pellet,,,not run,

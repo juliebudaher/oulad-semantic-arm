@@ -1,0 +1,8 @@
+setting,presentation,batch_size,n_rules,n_RR,n_CR,n_RC,n_CC,n_students,n_stage2_students,triples_identical,n_triples,max_triples_per_batch,lists_identical,oxigraph_seconds,total_seconds,peak_rss_mb
+cutoff_limited,DDD_2013J,10,7142,4903,211,1889,139,274,33,True,813469,69864,1.0,27.02,31.7,502
+cutoff_limited,DDD_2014B,10,7260,4972,239,1910,139,161,16,True,392675,75164,1.0,13.5,16.0,503
+cutoff_limited,DDD_2014J,10,5226,3551,188,1371,116,261,81,True,1216978,88983,1.0,29.17,33.5,574
+cutoff_limited,FFF_2013B,10,10003,7145,556,2098,204,246,52,True,1164002,104873,1.0,72.72,83.6,574
+cutoff_limited,FFF_2013J,10,8856,6234,482,1949,191,320,70,True,1479913,97856,1.0,49.7,57.7,588
+cutoff_limited,FFF_2014B,10,7022,4811,446,1578,187,217,81,True,1343126,134504,1.0,36.6,41.3,676
+cutoff_limited,FFF_2014J,10,7539,5125,525,1682,207,316,120,True,1931770,109741,1.0,53.78,61.1,690
