@@ -51,13 +51,13 @@ All scripts are run from the root of the repository, after `exp_chrono/prep.py`.
   exceeded the limit with 10 rules of a kind is not executed with 50 rules. Output `gen/bench_generalized.csv` (first execution).
 - `repeat`: executes twice more every configuration of `bench` that finished within the time limit (the configurations that
   exceeded it are executed once) and reports the median of the three executions. Outputs `gen/bench_generalized_reps.csv`
-  (all executions) and `gen/bench_generalized_median.csv` (Table 6).
+  (all executions) and `gen/bench_generalized_median.csv` (Table 5).
 
 ## Summary tables
 
 `python exp_robustness/make_tables.py` (after the scripts above, `exp_chrono/` and `exp_comparison/`) writes:
 
-- `fallback_tests.csv`: tests of Table 4 (see above).
+- `fallback_tests.csv`: tests of Table 3 (see above).
 - `chrono_table_c60.csv`: Table S4 (chronological and within-presentation NDCG@10 for both alignments, pooled over 18 pairs),
   computed from the outputs of `exp_chrono/`.
 - `module_level_c60_k10.csv`: approach vs each method at cutoff 60, K = 10, over the means of the 7 modules (Wilcoxon test;
