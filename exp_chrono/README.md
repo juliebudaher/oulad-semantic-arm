@@ -53,7 +53,7 @@ and has a cost of at most 2.
 Same split as the article for the 22 presentations at cutoffs 30, 60 and 90. Variants of the training data: `paper` (complete
 histories), `trunc_all` (learning resources first used by the training students up to the cutoff day, no outcome filter), and
 `trunc_succ` and `full_all` for decomposition. The test inputs and ground truths are the same in every variant. The fallback
-baselines of Table 4 are in `exp_robustness/`.
+baselines of Table 3 are in `exp_robustness/`.
 
 ## Notes
 

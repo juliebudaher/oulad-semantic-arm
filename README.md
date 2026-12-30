@@ -1,4 +1,4 @@
-# Compiling Mined Association Rules into Executable Ontology Knowledge for Explainable Recommendation of Learning Resources
+# Compiling Mined Association Rules into Executable Semantic Knowledge for Explainable Recommendation of Learning Resources
 
 Code, ontology, mined rules and result files of the article by Julie Bu Daher and Mahmoud Skafi
 (Department of Mathematics and Computer Science, Beirut Arab University), submitted to *Knowledge-Based Systems*.
@@ -25,6 +25,7 @@ conversion, the cache preparation reproduces `exp_chrono/resource_features.csv` 
 | `exp_robustness/` | Fallback baselines, training-only resource filter, verification of all rule kinds in the four rule languages (including the batched verification), benchmark of the generalized rules, module-level statistics | 6.4, 8.1, 8.2, 8.3, S3 |
 | `exp_bench/` | Controlled reasoning benchmark (identical workloads, dedicated CPU core, repetitions, memory, timeouts) and additional measurements | 7.3, 8.3 |
 | `exp_validity/` | Association between adherence to the rules and student success | 7.4, 8.5, S5 |
+| `exp_groundtruth/` | Robustness of the recommendation results to the definition of the ground truth (time windows, non-trivial resources, novelty) | 9 |
 | `exp_explain/` | Offline properties of the explanations, justification of the recommendations with the fallbacks; export of the mined rules | 7.4, 8.4 |
 | `rules/` | Mined rules of the selected setting at cutoff 60 (pruned specific rules and generalized rules, 22 presentations) | 5 |
 | `results/` | Large per-student result files | 8 |
@@ -36,16 +37,17 @@ Each folder has its own README with the commands, parameters, outputs and limita
 | Article | File |
 |---|---|
 | Tables S1 and S2 (dataset statistics) | `exp_baselines/dataset_stats.csv` |
-| Table 2 and Table S3 (recommendation quality) | `exp_baselines/summary.csv`, `exp_semantic/summary_tuned.csv`, `exp_comparison/task1_*.csv`, `exp_comparison/task3_presentation_level_c60_k10.csv`, `exp_kg/ppr_summary.csv`, `exp_kg/ppr_tests.csv` |
-| Table 3 (ablation) | `exp_comparison/task2_ablation_c60_k10.csv` |
-| Table 4 (cutoff-limited training) | `exp_robustness/fallback_filter_summary.csv`, `exp_robustness/fallback_tests.csv`, `exp_kg/ppr_summary.csv`, `exp_kg/ppr_tests.csv` |
+| Table 1 and Table S3 (recommendation quality) | `exp_baselines/summary.csv`, `exp_semantic/summary_tuned.csv`, `exp_comparison/task1_*.csv`, `exp_comparison/task3_presentation_level_c60_k10.csv`, `exp_kg/ppr_summary.csv`, `exp_kg/ppr_tests.csv` |
+| Table 2 (ablation) | `exp_comparison/task2_ablation_c60_k10.csv` |
+| Table 3 (cutoff-limited training) | `exp_robustness/fallback_filter_summary.csv`, `exp_robustness/fallback_tests.csv`, `exp_kg/ppr_summary.csv`, `exp_kg/ppr_tests.csv` |
 | Section 6.4 (verification of the implementations) | `exp_robustness/gen/` (including `lists_oxigraph_batched.csv`) |
-| Table 5 and Figure 3 (reasoning benchmark) | `exp_bench/bench_summary.csv`, `exp_bench/timeout_rates.csv`, `exp_bench/bench_extra.csv` |
-| Table 6 (benchmark of the generalized rules) | `exp_robustness/gen/bench_generalized_median.csv`, `exp_robustness/gen/bench_generalized_reps.csv` |
-| Table 7 (explanations) | `exp_explain/summary.csv` |
-| Table 8 (justification with the fallbacks) | `exp_explain/expl_compare_summary.csv` |
+| Table 4 and Figure 3 (reasoning benchmark) | `exp_bench/bench_summary.csv`, `exp_bench/timeout_rates.csv`, `exp_bench/bench_extra.csv` |
+| Table 5 (benchmark of the generalized rules) | `exp_robustness/gen/bench_generalized_median.csv`, `exp_robustness/gen/bench_generalized_reps.csv` |
+| Table 6 (explanations) | `exp_explain/summary.csv` |
+| Table 7 (justification with the fallbacks) | `exp_explain/expl_compare_summary.csv` |
 | Section 8.5 and S5 (association with success) | `exp_validity/regression_adherence.csv`, `exp_validity/tercile_success.csv` |
 | Table S4 (chronological evaluation) | `exp_chrono/step2_chrono_vs_within.csv`, `exp_chrono/chrono_safe_summary.csv`, `exp_robustness/chrono_table_c60.csv` |
+| Limitations, section 9 (ground-truth variants) | `exp_groundtruth/gt_variants_per_presentation.csv`, `exp_groundtruth/novelty_per_presentation.csv` |
 
 ## Environment
 Python 3.13, pandas 3.0, NumPy, SciPy 1.18, statsmodels 0.15, mlxtend 0.25, rdflib 7.6, owlready2 0.51 (with its HermiT reasoner),

@@ -8,7 +8,7 @@ with K = 10, with the complete training data (selected setting) and with the cut
 ```
 python exp_explain/explain_metrics.py   # exp_explain/summary.csv, exp_explain/per_presentation.csv, results/explanations_all.csv.gz
 python exp_explain/export_rules.py      # rules/mined_rules_selected_setting_cutoff60.csv.gz
-python exp_explain/expl_compare.py      # justification of the recommendations with the fallbacks (Table 8)
+python exp_explain/expl_compare.py      # justification of the recommendations with the fallbacks (Table 7)
 ```
 
 ## Measures
@@ -21,7 +21,7 @@ python exp_explain/expl_compare.py      # justification of the recommendations w
 
 ## Outputs
 
-`summary.csv` (Table 7), `per_presentation.csv`, and the explanations of every recommendation in
+`summary.csv` (Table 6), `per_presentation.csv`, and the explanations of every recommendation in
 `results/explanations_all.csv.gz`.
 
 ## Justification of the recommendations with the fallbacks
@@ -29,5 +29,5 @@ python exp_explain/expl_compare.py      # justification of the recommendations w
 `expl_compare.py` records, for every recommendation slot of the approach, of plain ARM and of plain ARM completed with a
 popularity or a type fallback (cutoff 60, K = 10), whether it is justified by a rule that fires for the student (with a
 resource or a class consequent), only by popularity, or by type and popularity, whether it has an ontology path, and the lift
-of the cited rule. Outputs `expl_compare_summary.csv` (Table 8), `expl_compare_per_presentation.csv` and
+of the cited rule. Outputs `expl_compare_summary.csv` (Table 7), `expl_compare_per_presentation.csv` and
 `results/expl_compare_all.csv.gz`.
